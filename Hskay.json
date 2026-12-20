@@ -22,5 +22,11 @@
         "key": "Aa123456",
         "expirydate": "15-12-2027",
         "Allowoffline": false
-    },  
+    },
+    {
+        "device_id": "890339e5f10a7f4f",
+        "key": "SUEbZ3pbTS",
+        "expirydate": "20-12-2027",
+        "Allowoffline": true
+    }
 ]
